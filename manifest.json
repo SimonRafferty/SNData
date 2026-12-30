@@ -1,6 +1,6 @@
 {
  "format": 1,
- "created": "2026-12-27T12:47:21Z",
+ "created": "2026-12-30T16:18:53Z",
  "parts": [
   {
    "id": "closures",
@@ -6660,47 +6660,107 @@
   },
   {
    "id": "voice",
-   "build": "2026-12-25 09:40",
+   "build": "2026-12-30 14:20",
    "osm_build": "",
    "form": "tar",
-   "unpacked_bytes": 558359143,
+   "unpacked_bytes": 255356750,
    "pieces": [
     {
-     "url": "https://github.com/SimonRafferty/SNData/releases/download/data-2026-12-27/voice.tar",
-     "bytes": 558387200,
-     "sha256": "61f06a96f3de90d39c0481a61ae92c1f9614281206755d45d308a7725363deb9"
+     "url": "https://github.com/SimonRafferty/SNData/releases/download/data-2026-12-30/voice.tar",
+     "bytes": 255395840,
+     "sha256": "4ae448528c6c283a13a175065222b488fe7c3a0eaba30948ac49512c2a147769"
     }
    ],
    "files": [
     {
+     "path": "clips/alice.bin",
+     "bytes": 17846601,
+     "sha256": "415c13f08aebd405e81781d39562af51749c13189e7fb6fe684d991f1931308d"
+    },
+    {
+     "path": "clips/alice.tsv",
+     "bytes": 141385,
+     "sha256": "1c5e3e67107de78bc5af0d80bb0a3f0441a3dffdccbccbfcb433724b79d2b3c7"
+    },
+    {
      "path": "clips/cori.bin",
-     "bytes": 50889,
-     "sha256": "a5fb6efe937993435232f44f896cd599e44111f0fd793a9259b87408a355f856"
+     "bytes": 51885,
+     "sha256": "a4c4ca2400cc128b2fc102e5ca45a5aae2b39c391cf3651f5cdf1ba3f86d31fa"
     },
     {
      "path": "clips/cori.tsv",
      "bytes": 116,
-     "sha256": "e27448fc0bb7d01b347eb96d4a0b5b78ff0e1949f88672ca9d55b1a36820a7f5"
+     "sha256": "056195cf06e464e1c861ad7280e6b60674ff9ef85aaaf16b6e278684323b64b3"
     },
     {
      "path": "clips/daniel.bin",
-     "bytes": 63870699,
-     "sha256": "cdc5cf1c20f2f3943003522a80e66eac0d1815b58cf090701b88212be81c3dc1"
+     "bytes": 17601988,
+     "sha256": "c7333487838d53e8ce7c7e63a2b842b538619028a4388c306b8681ed43cd3139"
     },
     {
      "path": "clips/daniel.tsv",
-     "bytes": 123533,
-     "sha256": "70bd86f5d407e3d5b935e61cb2aa130d2170d230539e1d78821c672ce6bfeba6"
+     "bytes": 141358,
+     "sha256": "56bde40d8c08ed618c8bd4de3e852e670b1cd35a7837fa6496f79d70452576e9"
+    },
+    {
+     "path": "clips/emma.bin",
+     "bytes": 15891611,
+     "sha256": "d19643cd1f76f254dbe90c7a40036eaef3ef85be6b46335496fdd1aa98a5a08d"
+    },
+    {
+     "path": "clips/emma.tsv",
+     "bytes": 141154,
+     "sha256": "ed20d89a00ba6012593d4cf9faaab920c2c207f43f8defd9444854c55cc5817d"
+    },
+    {
+     "path": "clips/fable.bin",
+     "bytes": 20384435,
+     "sha256": "13de1f13663df7e86a30b383341ba31e54fd1cb01ff5d38a465a1f4acc43f3de"
+    },
+    {
+     "path": "clips/fable.tsv",
+     "bytes": 141664,
+     "sha256": "3600ee9173b7ce568e3fa5cfe105a81144716cffe49d4dcd767cc0ecd6b86afe"
+    },
+    {
+     "path": "clips/george.bin",
+     "bytes": 18886163,
+     "sha256": "eaa6085bb69c31eaf577a2e2b077c9c687dd30c3994800a1c8341a3d8eefd266"
+    },
+    {
+     "path": "clips/george.tsv",
+     "bytes": 141510,
+     "sha256": "9f6cac27d482d8153dd61a51a6e36cedf7fc630aff1e9f61bc3dd9f407581b74"
+    },
+    {
+     "path": "clips/isabella.bin",
+     "bytes": 16734263,
+     "sha256": "58dee666d0e8610ea8ce3fe1602dd304b481b7e9b0efd55ddb1481609b41a91e"
+    },
+    {
+     "path": "clips/isabella.tsv",
+     "bytes": 141245,
+     "sha256": "4d360b8cb5b2693628ee89d54a38786ad47cdbce6b5541179f0805b59c2eb265"
+    },
+    {
+     "path": "clips/lewis.bin",
+     "bytes": 16732738,
+     "sha256": "d1fe414ae5468b4aebde545fdae788fa917db057871b95d60f8aa15d276f6dc4"
+    },
+    {
+     "path": "clips/lewis.tsv",
+     "bytes": 141254,
+     "sha256": "8ce4aa7f7177c641dd618074973d3c7ff86b72b45033a8058bb2911e6cdda1ce"
     },
     {
      "path": "clips/lily.bin",
-     "bytes": 69679132,
-     "sha256": "867859404105b80fefdfa660a67dc034a73e39199706f279051770e2becd4fcb"
+     "bytes": 18912988,
+     "sha256": "b61cb0a9c1c03ac48cf1c1279844d06ed772ad336e73d22c7639336880ff1885"
     },
     {
      "path": "clips/lily.tsv",
-     "bytes": 123576,
-     "sha256": "ca4d51e8a1a48e70687538be086673036ddf49309dda06723a4ce6841305c6bb"
+     "bytes": 141501,
+     "sha256": "f422abc766f1d84d6e32947543b83f94ee306b65124fe6ed437954146347183d"
     },
     {
      "path": "espeak-ng-data/en_dict",
@@ -6774,8 +6834,8 @@
     },
     {
      "path": "female.onnx",
-     "bytes": 63531507,
-     "sha256": "8b0d3cdd77f2878e0aa2048103eabb4d01b334783f99629f042bcf703aeba487"
+     "bytes": 16925023,
+     "sha256": "195f2c59b38e49ce8e60eb30a78fb106b443fdd49d03bce450179dcc370ff616"
     },
     {
      "path": "female.tokens.txt",
@@ -6788,19 +6848,19 @@
      "sha256": "38d76dfde845837b184668f8bab1c6426ad740b1af0fcebc349037822739e536"
     },
     {
-     "path": "kokoro/lexicon-gb-en.txt",
-     "bytes": 6366644,
-     "sha256": "d881e4795da5821bac0f1f2490ed47d375f8e440405dfcad94d76b4d2b10cc92"
-    },
-    {
      "path": "kokoro/LICENSE",
      "bytes": 11358,
      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
+     "path": "kokoro/lexicon-gb-en.txt",
+     "bytes": 6366644,
+     "sha256": "d881e4795da5821bac0f1f2490ed47d375f8e440405dfcad94d76b4d2b10cc92"
+    },
+    {
      "path": "kokoro/model.onnx",
-     "bytes": 325560556,
-     "sha256": "b40f62b166ac8164b0627ef48a0b358eda0985e272fb03ef5252e7206305da11"
+     "bytes": 82861773,
+     "sha256": "b0f51de718f137e4223e17a2fd60ca7ab99164166253112f55253bcb1ed086db"
     },
     {
      "path": "kokoro/tokens.txt",
@@ -6809,8 +6869,8 @@
     },
     {
      "path": "kokoro/voices.bin",
-     "bytes": 28200960,
-     "sha256": "1c5a5b983d3d50d8586d437a51f3faa2da7919ce76a013c081e65671a3447c29"
+     "bytes": 4177920,
+     "sha256": "464b61558cfa9e134adfa067106f155adc6c433788fd628edd4e136fb36284cc"
     }
    ]
   },
