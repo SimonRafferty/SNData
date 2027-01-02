@@ -4,52 +4,52 @@
  "parts": [
   {
    "id": "closures",
-   "build": "2026-12-25 13:15",
+   "build": "2026-12-29 16:09",
    "osm_build": "20261223T212127Z",
    "form": "files",
-   "unpacked_bytes": 4527401,
+   "unpacked_bytes": 4526559,
    "pieces": [
     {
      "url": "https://raw.githubusercontent.com/SimonRafferty/SNData/main/live/closures/closures-unmatched.json.gz",
-     "bytes": 247223,
-     "sha256": "fb9274fe9842339dea653fabc449186f7840c5b6636c43e0d1311abbfdfa0492"
+     "bytes": 241657,
+     "sha256": "7478a3521731f66bc121d8003bdf0d3961804aa9a9e5b7434f5366a39b474c4e"
     },
     {
      "url": "https://raw.githubusercontent.com/SimonRafferty/SNData/main/live/closures/closures.json.gz",
-     "bytes": 957583,
-     "sha256": "13859b7ba127a9b2ddd50f4ce5f4d4a7a9ebdfa840f6e67acdcb75282042ef15"
+     "bytes": 935884,
+     "sha256": "d03b94f7ec502f64ccf1613d3b8bca3d16dc97b19299da85b31093335b1d4bf7"
     },
     {
      "url": "https://raw.githubusercontent.com/SimonRafferty/SNData/main/live/closures/orders-unmatched.json.gz",
-     "bytes": 244038,
-     "sha256": "fa6abb428a15c8fe6ffb336679f56463abdd2156bc8808387361ad0d491c39de"
+     "bytes": 241299,
+     "sha256": "79f6c154d6b4354c0b5e81ffc8555e94fc1f7d12f4673b385400f701aa281ed3"
     },
     {
      "url": "https://raw.githubusercontent.com/SimonRafferty/SNData/main/live/closures/orders.json.gz",
-     "bytes": 3078557,
-     "sha256": "e78666b7025ce2da925ce05ed441b762e6a358a42db2e93523488977e9efdc51"
+     "bytes": 3107719,
+     "sha256": "20aedceafd0ec264754704b57b49d78a9efc69f14dd5a5f34b9284023000991f"
     }
    ],
    "files": [
     {
      "path": "closures-unmatched.json.gz",
-     "bytes": 247223,
-     "sha256": "fb9274fe9842339dea653fabc449186f7840c5b6636c43e0d1311abbfdfa0492"
+     "bytes": 241657,
+     "sha256": "7478a3521731f66bc121d8003bdf0d3961804aa9a9e5b7434f5366a39b474c4e"
     },
     {
      "path": "closures.json.gz",
-     "bytes": 957583,
-     "sha256": "13859b7ba127a9b2ddd50f4ce5f4d4a7a9ebdfa840f6e67acdcb75282042ef15"
+     "bytes": 935884,
+     "sha256": "d03b94f7ec502f64ccf1613d3b8bca3d16dc97b19299da85b31093335b1d4bf7"
     },
     {
      "path": "orders-unmatched.json.gz",
-     "bytes": 244038,
-     "sha256": "fa6abb428a15c8fe6ffb336679f56463abdd2156bc8808387361ad0d491c39de"
+     "bytes": 241299,
+     "sha256": "79f6c154d6b4354c0b5e81ffc8555e94fc1f7d12f4673b385400f701aa281ed3"
     },
     {
      "path": "orders.json.gz",
-     "bytes": 3078557,
-     "sha256": "e78666b7025ce2da925ce05ed441b762e6a358a42db2e93523488977e9efdc51"
+     "bytes": 3107719,
+     "sha256": "20aedceafd0ec264754704b57b49d78a9efc69f14dd5a5f34b9284023000991f"
     }
    ]
   },
